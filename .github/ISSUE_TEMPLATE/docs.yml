@@ -1,0 +1,32 @@
+{
+  "name": "Improve the documentation",
+  "description": "Improve the documentation for this project.",
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "Remove credentials and site data. Report vulnerabilities privately to hi@industriagents.com."
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "detail0",
+      "attributes": {
+        "label": "Page or section"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "detail1",
+      "attributes": {
+        "label": "Suggested correction"
+      },
+      "validations": {
+        "required": true
+      }
+    }
+  ]
+}

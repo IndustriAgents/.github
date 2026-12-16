@@ -1,0 +1,42 @@
+{
+  "name": "Report a bug",
+  "description": "Report a bug for this project.",
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "Remove credentials and site data. Report vulnerabilities privately to hi@industriagents.com."
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "detail0",
+      "attributes": {
+        "label": "Project version and environment"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "detail1",
+      "attributes": {
+        "label": "Steps to reproduce using a simulator or sample"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "detail2",
+      "attributes": {
+        "label": "Expected and actual results"
+      },
+      "validations": {
+        "required": true
+      }
+    }
+  ]
+}

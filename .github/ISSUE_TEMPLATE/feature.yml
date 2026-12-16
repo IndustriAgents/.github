@@ -1,0 +1,32 @@
+{
+  "name": "Suggest a feature",
+  "description": "Suggest a feature for this project.",
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "Remove credentials and site data. Report vulnerabilities privately to hi@industriagents.com."
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "detail0",
+      "attributes": {
+        "label": "What are you trying to achieve?"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "detail1",
+      "attributes": {
+        "label": "What change would help?"
+      },
+      "validations": {
+        "required": true
+      }
+    }
+  ]
+}
