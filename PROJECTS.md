@@ -1,0 +1,21 @@
+# Project directory
+
+[Examples](https://github.com/IndustriAgents/IndustriConnect/tree/main/examples) · [Research](ROADMAP.md) · [Roadmap board](https://github.com/orgs/IndustriAgents/projects/1) · [Discussions](https://github.com/orgs/IndustriAgents/discussions)
+
+| Project | Start here | Maturity | Contributors |
+| --- | --- | --- | --- |
+| [OPCUA-MCP](https://github.com/IndustriAgents/OPCUA-MCP) | Read OPC UA data with an AI agent using Python or Node.js. Includes a local simulator. | See project release notes | [Contributors](https://github.com/IndustriAgents/OPCUA-MCP/graphs/contributors) |
+| [IndustriConnect](https://github.com/IndustriAgents/IndustriConnect) | Connect AI agents to industrial systems through MCP servers and test workflows with simulated devices. | See project release notes | [Contributors](https://github.com/IndustriAgents/IndustriConnect/graphs/contributors) |
+| [IndustriCode](https://github.com/IndustriAgents/IndustriCode) | Chat with local or cloud models connected to industrial MCP servers. | See project release notes | [Contributors](https://github.com/IndustriAgents/IndustriCode/graphs/contributors) |
+| [FB2Skill](https://github.com/IndustriAgents/FB2Skill) | Convert IEC 61499 function blocks into RDF skill descriptions using MAESTRO or CaSkMan. | See project release notes | [Contributors](https://github.com/IndustriAgents/FB2Skill/graphs/contributors) |
+| [BACnet-MCP](https://github.com/IndustriAgents/BACnet-MCP) | Explore BACnet/IP devices and object properties through MCP with a simulated device for testing. | See project release notes | [Contributors](https://github.com/IndustriAgents/BACnet-MCP/graphs/contributors) |
+| [DNP3-MCP](https://github.com/IndustriAgents/DNP3-MCP) | Read DNP3 points and run class polls over TCP through MCP. Includes a simulated outstation. | See project release notes | [Contributors](https://github.com/IndustriAgents/DNP3-MCP/graphs/contributors) |
+| [EtherCAT-MCP](https://github.com/IndustriAgents/EtherCAT-MCP) | Explore EtherCAT networks through MCP with PySOEM and a mock slave. Hardware verification is pending. | Preview backends | [Contributors](https://github.com/IndustriAgents/EtherCAT-MCP/graphs/contributors) |
+| [EtherNetIP-MCP](https://github.com/IndustriAgents/EtherNetIP-MCP) | Browse and read Allen-Bradley Logix tags over EtherNet/IP through MCP. Includes a mock PLC. | See project release notes | [Contributors](https://github.com/IndustriAgents/EtherNetIP-MCP/graphs/contributors) |
+| [MODBUS-MCP](https://github.com/IndustriAgents/MODBUS-MCP) | Read coils and registers over Modbus TCP, UDP, or RTU through MCP. Includes a simulated device. | See project release notes | [Contributors](https://github.com/IndustriAgents/MODBUS-MCP/graphs/contributors) |
+| [MQTT-MCP](https://github.com/IndustriAgents/MQTT-MCP) | Work with MQTT topics and Sparkplug B messages through MCP. | See project release notes | [Contributors](https://github.com/IndustriAgents/MQTT-MCP/graphs/contributors) |
+| [PROFIBUS-MCP](https://github.com/IndustriAgents/PROFIBUS-MCP) | Explore PROFIBUS DP data and diagnostics through MCP with a simulated slave. | Preview backends | [Contributors](https://github.com/IndustriAgents/PROFIBUS-MCP/graphs/contributors) |
+| [PROFINET-MCP](https://github.com/IndustriAgents/PROFINET-MCP) | Explore PROFINET device discovery, GSDML files, and simulated I/O through MCP. See backend limits in the README. | Preview backends | [Contributors](https://github.com/IndustriAgents/PROFINET-MCP/graphs/contributors) |
+| [S7comm-MCP](https://github.com/IndustriAgents/S7comm-MCP) | Read Siemens S7 PLC data blocks and CPU state through MCP. Includes a simulated PLC. | See project release notes | [Contributors](https://github.com/IndustriAgents/S7comm-MCP/graphs/contributors) |
+| [OntoLab-Desktop](https://github.com/IndustriAgents/OntoLab-Desktop) | Download the OntoLab desktop preview for Apple silicon Macs. | Preview | [Contributors](https://github.com/IndustriAgents/OntoLab-Desktop/graphs/contributors) |
+| [OntoLab](https://github.com/IndustriAgents/OntoLab) | Build and review knowledge graphs with links to the original passages in your documents. | See project release notes | [Contributors](https://github.com/IndustriAgents/OntoLab/graphs/contributors) |

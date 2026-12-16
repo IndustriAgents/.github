@@ -16,6 +16,8 @@ Use [IndustriCode](https://github.com/IndustriAgents/IndustriCode) to chat with 
 
 ## Contribute
 
+[Project directory](https://github.com/IndustriAgents/.github/blob/main/PROJECTS.md) · [Discussions](https://github.com/orgs/IndustriAgents/discussions) · [Roadmap](https://github.com/orgs/IndustriAgents/projects/1)
+
 Have a simulator scenario, a documentation fix, or a reproducible bug? Open an issue in the project you use. For protocol-specific changes, find the right repository in the [adapter directory](https://github.com/IndustriAgents/IndustriConnect#projects-overview).
 
 [Website](https://industriagents.com/) · [Roadmap and research](https://github.com/IndustriAgents/.github/blob/main/ROADMAP.md) · [All repositories](https://github.com/orgs/IndustriAgents/repositories?type=public) · [Contact](mailto:hi@industriagents.com)
