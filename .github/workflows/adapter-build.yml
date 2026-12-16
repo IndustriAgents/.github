@@ -29,9 +29,19 @@ jobs:
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: '24'
-      - name: Install local MQTT broker
+      - name: Start an MQTT broker (Mosquitto)
         if: inputs.mqtt
-        run: sudo apt-get update && sudo apt-get install -y mosquitto
+        run: |
+          docker run -d --name mqtt-broker -p 127.0.0.1:1883:1883 \
+            eclipse-mosquitto:2 mosquitto -c /mosquitto-no-auth.conf
+          for _ in {1..30}; do
+            docker exec mqtt-broker mosquitto_sub -h 127.0.0.1 -t '$SYS/broker/version' -C 1 -W 2 \
+              && break
+            sleep 1
+          done
+          docker exec mqtt-broker mosquitto_pub -h 127.0.0.1 -t readiness -m ok
+          echo "MQTT_TEST_BROKER_URL=mqtt://127.0.0.1:1883" >> "$GITHUB_ENV"
+          echo "MQTT_TEST_REQUIRE_BROKER=1" >> "$GITHUB_ENV"
       - name: Validate requested release tag
         if: inputs.release_tag != ''
         env:

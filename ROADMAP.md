@@ -10,6 +10,8 @@ We organize work around three questions. Priorities can change as we learn from 
 
 ## Reproduce a result
 
+- [Run the offline station benchmark](https://github.com/IndustriAgents/IndustriConnect/tree/main/examples). Check 24 combinations of signal evidence and simulated permissions with Python.
+
 - Read the [IndustriConnect paper](https://arxiv.org/abs/2603.24703) and explore the [suite](https://github.com/IndustriAgents/IndustriConnect).
 - Try the [OPC UA simulated plant](https://github.com/IndustriAgents/OPCUA-MCP#try-it-without-hardware) and examine the [runtime comparison](https://github.com/IndustriAgents/OPCUA-MCP/blob/main/docs/compatibility.md).
 - Explore [OntoLab evaluation materials](https://github.com/IndustriAgents/OntoLab/tree/main/eval).
