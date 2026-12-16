@@ -1,4 +1,4 @@
-# Making the industrial world accessible to AI.
+# ![Making the industrial world accessible to AI.](images/profile.png)
 
 We provide the data, context, and tools AI agents need to operate in the industrial world.
 
